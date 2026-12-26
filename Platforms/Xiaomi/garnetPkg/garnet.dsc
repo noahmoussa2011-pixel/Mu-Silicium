@@ -29,7 +29,7 @@
   # 0 = SM7435
   # 1 = SM6450
   #
-  SOC_TYPE                       = 0
+  SOC_TYPE                       = 1
 
 !include NetraniPkg/NetraniPkg.dsc.inc
 
@@ -48,17 +48,17 @@
   #
   # SMBIOS
   #
-  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemManufacturer|"Xiaomi"
-  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemModel|"Redmi Note 13 Pro 5G"
-  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemRetailModel|"garnet"
-  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemRetailSku|"2312DRA50G"
-  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemBoardModel|"N16"
+  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemManufacturer|"Bell_Mobility"
+  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemModel|"Ahlo 1"
+  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemRetailModel|"CAV"
+  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemRetailSku|"Ahlo1"
+  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemBoardModel|"Cavendish"
 
   #
   # Simple Frame Buffer
   #
-  gSiliciumPkgTokenSpaceGuid.PcdFrameBufferWidth|1220
-  gSiliciumPkgTokenSpaceGuid.PcdFrameBufferHeight|2712
+  gSiliciumPkgTokenSpaceGuid.PcdFrameBufferWidth|1080
+  gSiliciumPkgTokenSpaceGuid.PcdFrameBufferHeight|2408
   gSiliciumPkgTokenSpaceGuid.PcdFrameBufferColorDepth|32
 
   #
